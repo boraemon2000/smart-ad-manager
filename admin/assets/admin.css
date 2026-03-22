@@ -1,0 +1,206 @@
+/* ─── Smart Ad Manager Admin CSS ─── */
+
+.sam-wrap { max-width: 1200px; }
+.sam-wrap h1 { margin-bottom: 20px; }
+
+/* KPI グリッド */
+.sam-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.sam-kpi-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px 20px;
+    border-left: 4px solid #ccc;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+
+.sam-kpi-card.sam-blue   { border-left-color: #2271b1; }
+.sam-kpi-card.sam-green  { border-left-color: #00a32a; }
+.sam-kpi-card.sam-orange { border-left-color: #d6742f; }
+.sam-kpi-card.sam-purple { border-left-color: #7e5bef; }
+.sam-kpi-card.sam-gray   { border-left-color: #888; }
+
+.sam-kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d2327;
+    line-height: 1.2;
+}
+
+.sam-kpi-label {
+    font-size: 12px;
+    color: #646970;
+    margin-top: 4px;
+}
+
+/* カード */
+.sam-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+
+.sam-card h2 {
+    font-size: 15px;
+    margin: 0 0 16px 0;
+    padding: 0 0 10px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+/* 編集画面 2カラムレイアウト */
+.sam-edit-grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+    align-items: start;
+    margin-top: 16px;
+}
+
+.sam-edit-main,
+.sam-edit-side { min-width: 0; }
+
+/* 画像プレビュー */
+#sam-image-preview {
+    min-height: 60px;
+    margin-bottom: 12px;
+    background: #f6f7f7;
+    border: 1px dashed #c3c4c7;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+}
+
+#sam-image-preview img {
+    max-width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    display: block;
+}
+
+#sam-image-preview:empty::after {
+    content: '画像なし';
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* ソータブルリスト */
+.sam-sortable {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sam-sortable-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin-bottom: 6px;
+    cursor: default;
+}
+
+.sam-sortable-item:hover {
+    background: #f6f7f7;
+}
+
+.sam-handle {
+    cursor: grab;
+    color: #b4b9be;
+    flex-shrink: 0;
+}
+
+.sam-handle:active { cursor: grabbing; }
+
+.sam-sortable-item.ui-sortable-helper {
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    border-color: #2271b1;
+    background: #f0f6ff;
+}
+
+.sam-sortable-item label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* 期間セレクタ */
+.sam-period-selector {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 8px;
+}
+
+/* 広告テーブル */
+.sam-ads-table code {
+    font-size: 11px;
+    background: #f0f0f1;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* 削除ボタン */
+.sam-delete-btn { color: #d63638 !important; }
+.sam-delete-btn:hover { background: #d63638 !important; color: #fff !important; border-color: #d63638 !important; }
+
+/* Trackerバッジ */
+.sam-tracker-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.sam-tracker-Y { background: #2271b1; color: #fff; }
+.sam-tracker-C { background: #d6742f; color: #fff; }
+.sam-tracker-I { background: #7e5bef; color: #fff; }
+.sam-tracker-N { background: #ddd;    color: #666; }
+
+/* プレビューボックス */
+.sam-preview-box {
+    min-height: 80px;
+    background: #f6f7f7;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.sam-preview-box img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ソータブルプレースホルダ */
+.sam-sortable-placeholder {
+    height: 44px;
+    background: #e8f0fe;
+    border: 2px dashed #2271b1;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+/* required マーク */
+.required { color: #d63638; }
+
+/* レスポンシブ */
+@media (max-width: 900px) {
+    .sam-edit-grid {
+        grid-template-columns: 1fr;
+    }
+}
